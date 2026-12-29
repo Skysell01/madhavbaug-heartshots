@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hridaya Shakti Heart Wellness Shots | Madhavbaug</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#fff8ef;color:#341619;line-height:1.5;padding-bottom:80px;overflow-x:hidden}
+h1,h2{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.08}
+h2{font-size:clamp(28px,6vw,44px);color:#8b1422;margin-bottom:16px}
+section{padding:40px 18px}
+.w{max-width:1040px;margin:auto}
+.btn{display:inline-block;border:0;border-radius:40px;padding:13px 24px;font:600 15px Poppins,sans-serif;text-decoration:none;cursor:pointer;background:#fbcd78;color:#4a0a14;text-align:center}
+.btn.line{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn.red{background:#a20f1c;color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #1f4a2e;outline-offset:2px}
+header{background:#fff;padding:10px 18px}
+header .w{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:600;font-size:21px;color:#a20f1c}.logo span{color:#0f6e80}
+header a{color:#8b1422;font-weight:600;font-size:14px;text-decoration:none}
+
+.hero{background:radial-gradient(circle at 70% 45%,#9c1a2e,#7c1024 45%,#4a0814);color:#fff8ef;padding-top:30px}
+.hero .w{display:grid;gap:22px}
+h1{font-size:clamp(42px,9vw,76px)}
+.hero p{margin:12px 0 18px;max-width:44ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.stage{position:relative;text-align:center;padding-bottom:14px}
+.stage .pack{position:relative;display:inline-block;width:min(62%,290px);margin-right:min(16%,54px);animation:beat 2.4s ease-in-out infinite}
+.stage .jar{position:relative;display:block;width:100%;height:auto;z-index:1;filter:drop-shadow(0 24px 24px #2a0209aa)}
+.stage .hero-sachet{position:absolute;right:-27%;bottom:0;width:23%;height:auto;z-index:2;transform:rotate(-7deg);transform-origin:bottom left;filter:drop-shadow(-8px 10px 14px #240107cc)}
+.stage .pack::after{content:"";position:absolute;left:-2%;right:-28%;bottom:-12px;height:26px;background:radial-gradient(ellipse at center,#1d0106cc 0%,#1d010655 45%,transparent 75%);z-index:0;pointer-events:none}
+.ecg{position:absolute;left:-20px;right:-20px;top:42%;width:calc(100% + 40px);height:90px;fill:none;stroke:#fbcd78;stroke-width:2.5;stroke-dasharray:300 900;animation:ecg 2.4s linear infinite}
+@keyframes ecg{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}
+@keyframes beat{0%,30%,100%{transform:scale(1)}10%{transform:scale(1.035)}20%{transform:scale(1.005)}}
+
+.stats{background:#fff;padding:24px 18px}
+.stats .w{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:center;font-size:13px}
+.stats b{display:block;font:400 30px 'DM Serif Display',serif;color:#8b1422}
+.last{grid-column:1/-1}
+.note{font-size:11.5px;opacity:.75;margin-top:14px;text-align:center}
+
+.herbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:520px}
+.herbs button{background:none;border:0;font:500 12.5px Poppins,sans-serif;color:#341619;cursor:pointer}
+.herbs img{width:100%;max-width:120px;border-radius:50%;border:3px solid #f1dcc5;transition:.3s;display:block;margin:0 auto 4px}
+.herbs [aria-pressed=true] img{border-color:#a20f1c;transform:scale(1.08)}
+#info{margin-top:16px;max-width:520px;background:#1f4a2e;color:#fff;border-radius:16px;padding:16px;min-height:100px}
+#info b{display:block;font-size:18px}
+
+.benefits{background:#ffe6c7}
+.benefits ul{list-style:none}
+.benefits li{padding:16px 0;border-top:1px solid #8b142233}
+.benefits li b{display:block;font:400 23px 'DM Serif Display',serif;color:#8b1422}
+
+.vs{display:grid;grid-template-columns:1fr 1fr;border-radius:20px;overflow:hidden;font-size:13.5px}
+.vs div{padding:18px 14px;background:#bcb4ae}.vs div+div{background:#fff;border:2px solid #a20f1c}
+.vs h3{font:400 23px/1.1 'DM Serif Display',serif;margin-bottom:10px}
+.vs p{margin-top:8px}
+
+.how{display:grid;gap:20px;align-items:center}
+.how img{height:300px;margin:auto;display:block}
+.how ol{padding-left:20px}.how li{margin-bottom:12px}
+
+details{border-bottom:1px solid #e3cbb4;padding:13px 0}
+summary{cursor:pointer;font-weight:600}
+details p{padding-top:8px;font-size:14px}
+
+.order{background:#4a0814;color:#fff8ef}
+.order h2{color:#fbcd78}
+form{display:grid;gap:10px;max-width:440px}
+input{font:400 16px Poppins,sans-serif;padding:13px 16px;border-radius:12px;border:0}
+footer{padding:22px 18px;font-size:12px}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -4px 18px #4a081433;padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px;justify-content:center;z-index:9;transform:translateY(110%);transition:.3s}
+.sticky.on{transform:none}
+.sticky .btn{flex:1;max-width:260px;padding:12px 8px}
+.sticky .line{color:#8b1422}
+
+@media(min-width:760px){
+ .hero .w,.two,.how{grid-template-columns:1fr 1fr;display:grid;gap:40px;align-items:center}
+ .stats .w{grid-template-columns:repeat(5,1fr)}.last{grid-column:auto}
+}
+
+/* benefits */
+.benefits h2{text-align:center}
+.cards{display:grid;gap:44px;margin-top:44px}
+.card{background:#fff;border-radius:120px 120px 20px 20px;padding:0 20px 24px;text-align:center;border-bottom:5px solid #a20f1c}
+.ico{width:78px;height:78px;margin:-30px auto 14px;border-radius:50%;background:#8b1422;display:grid;place-items:center;animation:ring 2.4s infinite}
+.ico svg{width:40px;height:40px;fill:none;stroke:#fbcd78;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font:400 22px/1.15 'DM Serif Display',serif;color:#8b1422;margin-bottom:8px}
+.card p{font-size:14px}
+@keyframes ring{0%{box-shadow:0 0 0 0 #a20f1c77}70%,100%{box-shadow:0 0 0 18px #a20f1c00}}
+/* sachet stage */
+.pulse{position:relative;height:390px;overflow:hidden;border-radius:200px 200px 24px 24px;background:radial-gradient(circle at 50% 50%,#b3243a,#7c1024 50%,#4a0814)}
+.how .pulse .sachet{position:absolute;left:50%;top:40px;height:310px;margin:0;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 18px 18px #1d0106aa);animation:float 4s ease-in-out infinite}
+.pulse i{position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px;border:2px solid #fbcd78;border-radius:50%;opacity:0;animation:wave 3s ease-out infinite}
+.pulse i:nth-of-type(2){animation-delay:1s}.pulse i:nth-of-type(3){animation-delay:2s}
+.pulse .ecg{left:0;right:0;width:100%;top:45%;z-index:1}
+.how .pulse .herb{position:absolute;width:66px;height:66px;margin:0;border-radius:50%;z-index:2;animation:float 5s ease-in-out infinite}
+@keyframes wave{0%{transform:scale(.6);opacity:.8}100%{transform:scale(2.6);opacity:0}}
+@keyframes float{50%{translate:0 -10px}}
+/* new sections */
+.grid3{display:grid;gap:12px}
+.box{background:#fff;border:1px solid #f1dcc5;border-radius:16px;padding:18px;font-size:14px}
+.box b{display:block;font:400 20px 'DM Serif Display',serif;color:#8b1422;margin-bottom:4px}
+.green{background:#1f4a2e;color:#fff}.green h2{color:#fbcd78}.green .box{background:#fff;color:#341619}
+.alert{background:#fff;border-left:6px solid #a20f1c;border-radius:12px;padding:18px}
+@media(min-width:760px){.cards,.grid3{grid-template-columns:repeat(3,1fr);gap:20px}}
+/* announcement + marquee */
+.announce{background:#4a0814;color:#fbcd78;text-align:center;font-size:12.5px;font-weight:500;padding:7px 12px;line-height:1.35}
+.announce a{color:#fff;font-weight:600;white-space:nowrap}
+.marq{background:#fbcd78;color:#4a0814;overflow:hidden;white-space:nowrap;padding:9px 0;font-weight:600;font-size:14px}
+.marq div{display:inline-flex;width:max-content;animation:marq 25s linear infinite}
+.marq span::after{content:"♥";margin:0 18px;color:#a20f1c}
+.marq:hover div{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+/* FAQ */
+.faq{background:#ffe6c7}
+.faq .w{max-width:760px}
+.faq h2{text-align:center;margin-bottom:22px}
+.faq details{background:#fff;border:1.5px solid #f1dcc5;border-radius:16px;margin-bottom:10px;padding:0;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.faq details[open]{border-color:#a20f1c;box-shadow:0 10px 24px #7c102426}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 14px 14px 18px;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:#ffe6c7;color:#8b1422;font:400 22px/30px Poppins,sans-serif;text-align:center;transition:.3s}
+.faq details[open] summary::after{transform:rotate(45deg);background:#a20f1c;color:#fff}
+.faq details p{padding:0 18px 16px;animation:open .35s ease}
+.faq-help{text-align:center;margin-top:20px;font-size:14px}
+.faq-help a{display:inline-block;margin-top:8px}
+@keyframes open{from{opacity:0;transform:translateY(-6px)}}
+/* live stats */
+.stats b{font-variant-numeric:tabular-nums}
+.stats .w>div::after{content:"";display:block;height:3px;width:0;margin:8px auto 0;background:#a20f1c;border-radius:3px;transition:width .2s}
+.stats .w>div.run::after{width:56px;transition:width 2.5s ease-out}
+/* brand showcase posters */
+.showcase{background:#fff;padding:44px 18px}
+.showcase h2{text-align:center;margin-bottom:6px}
+.showcase .sub{text-align:center;font-size:14.5px;opacity:.82;margin-bottom:24px}
+.posters{display:grid;gap:20px;max-width:920px;margin:auto}
+.poster{margin:0;border-radius:22px;overflow:hidden;border:1.5px solid #f1dcc5;box-shadow:0 16px 34px #4a081422;background:#fff8ef;max-width:440px;width:100%;justify-self:center;transition:transform .35s ease,box-shadow .35s ease}
+.poster img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.poster:hover{transform:translateY(-5px);box-shadow:0 24px 44px #4a081433}
+@media(min-width:760px){.posters{grid-template-columns:1fr 1fr;gap:28px}.poster{max-width:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- REPLACE: announcement text (add an offer only if the client confirms it) -->
+<div class="announce">30 heart wellness shots in one jar. <a href="#order">Request a callback</a></div>
+
+<header><div class="w">
+  <div class="logo">Madhav<span>baug</span></div> <!-- REPLACE: official logo <img> -->
+  <a href="tel:+917688830111">Call +91 76888 30111</a> <!-- REPLACE: phone number if needed -->
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <h1>Hridaya Shakti<br>Heart Wellness Shots</h1>
+    <p>A daily Ayurvedic shot with Arjuna, Garlic, Guggul, Turmeric, Ashwagandha and Cinnamon. 30 sachets of 20 ml each.</p>
+    <div class="cta"><a class="btn" href="#order">Request a callback</a><a class="btn line" href="#inside">See what’s inside</a></div>
+  </div>
+  <div class="stage">
+    <svg class="ecg" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45H150l15-12 15 12h25l12 30 18-70 18 55 12-15h70l15-14 16 14H600"/></svg>
+    <div class="pack">
+      <img class="jar" data-img="jar" alt="Hridaya Shakti Heart Wellness Shots jar">
+      <img class="hero-sachet" data-img="sachet" alt="20 ml Hridaya Shakti sachet">
+    </div>
+  </div>
+</div></section>
+
+<!-- Benefits marquee: REPLACE text in both groups (the second copy keeps the loop seamless) -->
+<div class="marq"><div><span>Supports heart health</span><span>Helps maintain healthy cholesterol</span><span>Promotes healthy circulation</span><span>6 key Ayurvedic herbs</span><span>Zero prep, zero mess</span><span>30 sachets of 20 ml</span><i aria-hidden="true" style="display:contents;font-style:normal"><span>Supports heart health</span><span>Helps maintain healthy cholesterol</span><span>Promotes healthy circulation</span><span>6 key Ayurvedic herbs</span><span>Zero prep, zero mess</span><span>30 sachets of 20 ml</span></i></div></div>
+
+<!-- Stats: copied from madhavbaug.org homepage -->
+<section class="stats"><div class="w">
+  <div><b data-n="2000000">20,00,000+</b>patients served</div>
+  <div><b data-n="600000">6,00,000+</b>lives transformed</div>
+  <div><b data-n="200">200+</b>research papers published</div>
+  <div><b data-n="650">650+</b>Ayurvedic physicians</div>
+  <div class="last"><b data-n="350">350+</b>clinics and hospitals</div>
+</div><p class="note">Figures describe Madhavbaug as an organisation, not results of this product.</p></section>
+
+<section id="inside"><div class="w two">
+  <div><h2>What’s inside your daily heart shot</h2><p>Tap a herb to know more.</p><div id="info" aria-live="polite"></div></div>
+  <div class="herbs">
+    <button data-h="Arjuna|Supports heart health."><img data-img="arjuna" alt="">Arjuna</button>
+    <button data-h="Garlic|Helps maintain healthy cholesterol."><img data-img="garlic" alt="">Garlic</button>
+    <button data-h="Turmeric|With Guggul, promotes healthy circulation."><img data-img="turmeric" alt="">Turmeric</button>
+    <button data-h="Guggul|With Turmeric, promotes healthy circulation."><img data-img="guggul" alt="">Guggul</button>
+    <button data-h="Ashwagandha|For everyday wellness."><img data-img="ashwa" alt="">Ashwagandha</button>
+    <button data-h="Cinnamon|For everyday wellness."><img data-img="cinnamon" alt="">Cinnamon</button>
+  </div>
+</div></section>
+
+<section class="benefits"><div class="w">
+  <h2>Care for every beat</h2>
+  <div class="cards">
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3 14.5 3 8.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 9 2.500C21 14.5 12 20 12 20Z"/><path d="M6 12h3l1.5-3 2.5 6 1.5-3H18"/></svg></div><h3>Supports heart health</h3><p>A simple addition to your daily heart care routine.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s-7 8-7 12a7 7 0 0 0 14 0c0-4-7-12-7-12Z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></div><h3>Helps maintain healthy cholesterol</h3><p>Best paired with a balanced diet and regular activity.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-5L4 8m0-5v5h5M4 13a8 8 0 0 0 14 5l2-2m0 5v-5h-5"/></svg></div><h3>Promotes healthy circulation</h3><p>Six key Ayurvedic herbs, along with other natural herbs.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Who is it for?</h2>
+  <div class="grid3">
+    <div class="box"><b>Desk-bound days</b>Long sitting hours and little time for exercise.</div>
+    <div class="box"><b>Watching cholesterol</b>You want daily support alongside your doctor’s plan.</div>
+    <div class="box"><b>Family history</b>Heart trouble runs at home and you want to start caring early.</div>
+  </div>
+  <p class="note">If you have a diagnosed condition or take medicines, ask your doctor before starting.</p>
+</div></section>
+
+<section class="showcase"><div class="w">
+  <h2>A quiet strength, every day</h2>
+  <p class="sub">30 ready-to-drink Ayurvedic shots crafted for your daily heart care ritual.</p>
+  <div class="posters">
+    <figure class="poster"><img data-img="posterStrength" width="1080" height="1350" loading="lazy" alt="A quiet strength — Hridaya Shakti Heart Wellness Shots strengthens heart naturally, supports healthy cholesterol, improves blood circulation, daily Ayurvedic heart care"></figure>
+    <figure class="poster"><img data-img="posterRitual" width="1080" height="1350" loading="lazy" alt="Hridaya Shakti Daily Ritual — 20 ml of stillness for the heart that carries you, with Arjuna, Garlic, Guggul, Turmeric, Ashwagandha and Cinnamon"></figure>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>6 herbs to boil, or 1 shot to drink</h2>
+  <div class="vs">
+    <div><h3>Making it at home</h3><p>✕ Buy and store all six</p><p>✕ Clean, soak, boil, strain</p><p>✕ Start over tomorrow</p></div>
+    <div><h3>Hridaya Shakti</h3><p>✓ All six herbs, and more</p><p>✓ Zero prep, zero mess</p><p>✓ Daily heart support</p></div>
+  </div>
+</div></section>
+
+<section><div class="w how">
+  <div class="pulse">
+    <i></i><i></i><i></i>
+    <svg class="ecg" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45H150l15-12 15 12h25l12 30 18-70 18 55 12-15h70l15-14 16 14H600"/></svg>
+    <img class="herb" data-img="arjuna" alt="" style="left:8%;top:22%">
+    <img class="herb" data-img="garlic" alt="" style="right:8%;top:30%;animation-delay:-2s">
+    <img class="herb" data-img="turmeric" alt="" style="left:10%;bottom:12%;animation-delay:-3s">
+    <img class="herb" data-img="cinnamon" alt="" style="right:10%;bottom:8%;animation-delay:-1s">
+    <img class="sachet" data-img="sachet" alt="20 ml Hridaya Shakti sachet">
+  </div>
+  <div><h2>How to take it</h2>
+    <!-- REPLACE: confirm dosage and timing with the official pack label -->
+    <ol><li>Check the pack label or ask your doctor for the right dose and timing.</li><li>Tear open one 20 ml sachet.</li><li>Take it as directed, and keep up your diet, walk and regular check-ups.</li></ol>
+  </div>
+</div></section>
+
+<section class="green"><div class="w">
+  <h2>Small habits that help your heart</h2>
+  <div class="grid3">
+    <div class="box"><b>Move daily</b>Aim for about 30 minutes of walking on most days, if your doctor agrees.</div>
+    <div class="box"><b>Eat mindfully</b>More vegetables and fibre, less salt, sugar and fried food.</div>
+    <div class="box"><b>Check regularly</b>Keep an eye on blood pressure, sugar and cholesterol.</div>
+  </div>
+</div></section>
+
+<!-- Care pathway: from madhavbaug.org -->
+<section><div class="w">
+  <h2>Need more than a shot? Meet our doctors</h2>
+  <div class="grid3">
+    <div class="box"><b>Diagnose and measure</b>Health risk assessment, stress ECG and metabolic testing.</div>
+    <div class="box"><b>Treat through integrated care</b>Ayurveda programmes and Panchakarma with modern diagnostics.</div>
+    <div class="box"><b>Track and sustain</b>Diet plans, guided exercise and regular doctor follow-up.</div>
+  </div>
+  <p style="margin-top:18px"><a class="btn red" href="https://madhavbaug.org/contact-us#contact-form" target="_blank" rel="noopener">Book an appointment</a></p>
+</div></section>
+
+<section style="padding-top:0"><div class="w alert">
+  <b>Don’t wait in an emergency.</b> Chest pain, severe breathlessness, fainting or stroke symptoms need a hospital right away. <a href="tel:112" style="color:#a20f1c;font-weight:600">Call 112</a>
+</div></section>
+
+<section class="faq"><div class="w">
+  <h2>Questions people ask</h2>
+  <details name="faq" open><summary>Can I stop my heart medicines?</summary><p>No. Do not stop or change any prescribed medicine without your doctor’s advice.</p></details>
+  <details name="faq"><summary>Who should ask a doctor first?</summary><p>Anyone with a heart condition, diabetes or blood pressure problems, anyone on blood thinners or other medicines, anyone with surgery planned, and pregnant or breastfeeding women.</p></details>
+  <details name="faq"><summary>How many shots are in one jar?</summary><p>30 sachets of 20 ml each (600 ml in total).</p></details>
+  <details name="faq"><summary>I have chest pain. Will this help?</summary><p>This is not for emergencies. Call 112 or go to the nearest hospital immediately.</p></details>
+  <div class="faq-help">Still have a question?<br><a class="btn red" href="tel:+917688830111">Talk to our team</a></div> <!-- REPLACE: phone -->
+</div></section>
+
+<section class="order" id="order"><div class="w two">
+  <div><h2>Start your daily heart routine</h2><p>Share your details and send your request on WhatsApp.</p></div>
+  <form id="lead">
+    <input name="n" placeholder="Your name" aria-label="Your name" required>
+    <input name="p" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number" aria-label="Mobile number" required>
+    <input name="c" placeholder="City" aria-label="City" required>
+    <button class="btn">Send on WhatsApp</button>
+    <a class="btn line" href="https://madhavbaug.org/products?category=heart-disease" target="_blank" rel="noopener">Shop heart care products</a> <!-- REPLACE: direct product URL -->
+  </form>
+</div></section>
+
+<footer><div class="w">
+  <p><b>Disclaimer:</b> This product is not a substitute for medical advice, treatment or emergency care. It is not intended to diagnose, treat or cure any disease. Individual results may vary.</p>
+  <p>1702-1706, 17th Floor, Mahavir Business Park, Teen Haath Naka, Thane West 400604. © 2026 Madhavbaug.</p>
+</div></footer>
+
+<div class="sticky" id="sticky">
+  <a class="btn line" href="tel:+917688830111">Call now</a> <!-- REPLACE: phone -->
+  <a class="btn red" href="#order">Order Hridaya Shakti</a>
+</div>
+
+<script>
+var WHATSAPP = "917688830111"; // REPLACE: WhatsApp number (check that this number is on WhatsApp)
+
+// REPLACE: image URLs. Embedded images are at the bottom, in window.IMG
+document.addEventListener("DOMContentLoaded", function(){
+  document.querySelectorAll("[data-img]").forEach(function(e){ e.src = IMG[e.dataset.img]; });
+
+  var herbs = document.querySelectorAll("[data-h]");
+  function pick(b){
+    herbs.forEach(function(x){ x.setAttribute("aria-pressed", x === b); });
+    var d = b.dataset.h.split("|");
+    document.getElementById("info").innerHTML = "<b>" + d[0] + "</b>" + d[1];
+  }
+  herbs.forEach(function(b){ b.onclick = function(){ pick(b); }; });
+  pick(herbs[0]);
+
+  // live count-up stats: 0 se asli number tak, har baar section dikhne pe
+  var nums = document.querySelectorAll("[data-n]");
+  var SPEED = 2500; // REPLACE: counting time in milliseconds
+  function fmt(n){ return n.toLocaleString("en-IN") + "+"; }
+  function count(el){
+    var end = +el.dataset.n, t0 = null;
+    cancelAnimationFrame(el.raf);
+    el.parentNode.classList.add("run");
+    el.raf = requestAnimationFrame(function step(t){
+      t0 = t0 || t;
+      var k = Math.min((t - t0) / SPEED, 1);
+      el.textContent = fmt(Math.round(end * (1 - Math.pow(1 - k, 3))));
+      if(k < 1) el.raf = requestAnimationFrame(step);
+    });
+  }
+  if("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io = new IntersectionObserver(function(list){
+      list.forEach(function(en){
+        var el = en.target.querySelector("[data-n]");
+        if(en.isIntersecting) count(el);
+        else { cancelAnimationFrame(el.raf); el.textContent = "0+"; en.target.classList.remove("run"); }
+      });
+    }, {threshold:0.2});
+    nums.forEach(function(e){ e.textContent = "0+"; io.observe(e.parentNode); });
+  }
+
+  // sticky CTA: shows after the hero, hides at the form
+  var hero = document.querySelector(".hero"), order = document.getElementById("order");
+  function bar(){
+    var r = order.getBoundingClientRect();
+    document.getElementById("sticky").classList.toggle("on", hero.getBoundingClientRect().bottom < 120 && !(r.top < innerHeight - 100 && r.bottom > 100));
+  }
+  addEventListener("scroll", bar, {passive:true}); bar();
+
+  document.getElementById("lead").onsubmit = function(e){
+    e.preventDefault(); var f = e.target;
+    var msg = "Hi, I want to order Hridaya Shakti Shots.\nName: " + f.n.value + "\nMobile: " + f.p.value + "\nCity: " + f.c.value;
+    window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg), "_blank");
+  };
+});
+</script>
+<script>
+/* Extracted images from the pasted code.
+   NOTE: turmeric, guggul, and cinnamon were cut off by message truncation,
+   so matching-style WebP images are stored in public/images/. Replace those files
+   with your originals anytime for an exact pixel match. */
+window.IMG = {
+  "jar": "images/jar.webp",
+  "sachet": "images/sachet.webp",
+  "arjuna": "images/arjuna.webp",
+  "garlic": "images/garlic.webp",
+  "turmeric": "images/turmeric.webp",
+  "guggul": "images/guggul.webp",
+  "ashwa": "images/ashwa.webp",
+  "cinnamon": "images/cinnamon.webp",
+  "posterStrength": "images/poster-strength.webp",
+  "posterRitual": "images/poster-ritual.webp"
+};
+</script>
+</body>
+</html>
