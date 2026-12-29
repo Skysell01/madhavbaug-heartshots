@@ -71,11 +71,17 @@ details p{padding-top:8px;font-size:14px}
 .order h2{color:#fbcd78}
 form{display:grid;gap:10px;max-width:440px}
 input{font:400 16px Poppins,sans-serif;padding:13px 16px;border-radius:12px;border:0}
+button:disabled{opacity:.7;cursor:not-allowed}
+.form-msg{font-size:13.5px;font-weight:500;padding:10px 14px;border-radius:10px;display:none;line-height:1.4}
+.form-msg.show{display:block}
+.form-msg.ok{background:#1f4a2e;color:#fff;border:1px solid #8fd1a6}
+.form-msg.warn{background:#fbcd78;color:#4a0a14}
+.form-msg.err{background:#7c1024;color:#fff;border:1px solid #ffb3be}
 footer{padding:22px 18px;font-size:12px}
 
 .sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -4px 18px #4a081433;padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px;justify-content:center;z-index:9;transform:translateY(110%);transition:.3s}
 .sticky.on{transform:none}
-.sticky .btn{flex:1;max-width:260px;padding:12px 8px}
+.sticky .btn{flex:1;max-width:380px;padding:13px 16px}
 .sticky .line{color:#8b1422}
 
 @media(min-width:760px){
@@ -142,6 +148,9 @@ footer{padding:22px 18px;font-size:12px}
 .poster{margin:0;border-radius:22px;overflow:hidden;border:1.5px solid #f1dcc5;box-shadow:0 16px 34px #4a081422;background:#fff8ef;max-width:440px;width:100%;justify-self:center;transition:transform .35s ease,box-shadow .35s ease}
 .poster img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 .poster:hover{transform:translateY(-5px);box-shadow:0 24px 44px #4a081433}
+.sec-cta{text-align:center;margin-top:22px}
+.sec-cta.left{text-align:left}
+header a.btn.hdr-cta{padding:8px 16px;font-size:13px;color:#fff;white-space:nowrap}
 @media(min-width:760px){.posters{grid-template-columns:1fr 1fr;gap:28px}.poster{max-width:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -149,18 +158,18 @@ footer{padding:22px 18px;font-size:12px}
 <body>
 
 <!-- REPLACE: announcement text (add an offer only if the client confirms it) -->
-<div class="announce">30 heart wellness shots in one jar. <a href="#order">Request a callback</a></div>
+<div class="announce">30 heart wellness shots in one jar. <a href="#order">Get your heart shot</a></div>
 
 <header><div class="w">
   <div class="logo">Madhav<span>baug</span></div> <!-- REPLACE: official logo <img> -->
-  <a href="tel:+917688830111">Call +91 76888 30111</a> <!-- REPLACE: phone number if needed -->
+  <a class="btn red hdr-cta" href="#order">Get your heart shot</a>
 </div></header>
 
 <section class="hero"><div class="w">
   <div>
     <h1>Hridaya Shakti<br>Heart Wellness Shots</h1>
     <p>A daily Ayurvedic shot with Arjuna, Garlic, Guggul, Turmeric, Ashwagandha and Cinnamon. 30 sachets of 20 ml each.</p>
-    <div class="cta"><a class="btn" href="#order">Request a callback</a><a class="btn line" href="#inside">See what’s inside</a></div>
+    <div class="cta"><a class="btn" href="#order">Get your heart shot</a></div>
   </div>
   <div class="stage">
     <svg class="ecg" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45H150l15-12 15 12h25l12 30 18-70 18 55 12-15h70l15-14 16 14H600"/></svg>
@@ -181,10 +190,10 @@ footer{padding:22px 18px;font-size:12px}
   <div><b data-n="200">200+</b>research papers published</div>
   <div><b data-n="650">650+</b>Ayurvedic physicians</div>
   <div class="last"><b data-n="350">350+</b>clinics and hospitals</div>
-</div><p class="note">Figures describe Madhavbaug as an organisation, not results of this product.</p></section>
+</div><p class="note">Figures describe Madhavbaug as an organisation, not results of this product.</p><div class="sec-cta"><a class="btn red" href="#order">Get your heart shot</a></div></section>
 
 <section id="inside"><div class="w two">
-  <div><h2>What’s inside your daily heart shot</h2><p>Tap a herb to know more.</p><div id="info" aria-live="polite"></div></div>
+  <div><h2>What’s inside your daily heart shot</h2><p>Tap a herb to know more.</p><div id="info" aria-live="polite"></div><div class="sec-cta left"><a class="btn red" href="#order">Get your heart shot</a></div></div>
   <div class="herbs">
     <button data-h="Arjuna|Supports heart health."><img data-img="arjuna" alt="">Arjuna</button>
     <button data-h="Garlic|Helps maintain healthy cholesterol."><img data-img="garlic" alt="">Garlic</button>
@@ -202,6 +211,7 @@ footer{padding:22px 18px;font-size:12px}
 <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s-7 8-7 12a7 7 0 0 0 14 0c0-4-7-12-7-12Z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></div><h3>Helps maintain healthy cholesterol</h3><p>Best paired with a balanced diet and regular activity.</p></div>
 <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-5L4 8m0-5v5h5M4 13a8 8 0 0 0 14 5l2-2m0 5v-5h-5"/></svg></div><h3>Promotes healthy circulation</h3><p>Six key Ayurvedic herbs, along with other natural herbs.</p></div>
   </div>
+  <div class="sec-cta"><a class="btn red" href="#order">Get your heart shot</a></div>
 </div></section>
 
 <section><div class="w">
@@ -212,6 +222,7 @@ footer{padding:22px 18px;font-size:12px}
     <div class="box"><b>Family history</b>Heart trouble runs at home and you want to start caring early.</div>
   </div>
   <p class="note">If you have a diagnosed condition or take medicines, ask your doctor before starting.</p>
+  <div class="sec-cta"><a class="btn red" href="#order">Get your heart shot</a></div>
 </div></section>
 
 <section class="showcase"><div class="w">
@@ -221,6 +232,7 @@ footer{padding:22px 18px;font-size:12px}
     <figure class="poster"><img data-img="posterStrength" width="1080" height="1350" loading="lazy" alt="A quiet strength — Hridaya Shakti Heart Wellness Shots strengthens heart naturally, supports healthy cholesterol, improves blood circulation, daily Ayurvedic heart care"></figure>
     <figure class="poster"><img data-img="posterRitual" width="1080" height="1350" loading="lazy" alt="Hridaya Shakti Daily Ritual — 20 ml of stillness for the heart that carries you, with Arjuna, Garlic, Guggul, Turmeric, Ashwagandha and Cinnamon"></figure>
   </div>
+  <div class="sec-cta"><a class="btn red" href="#order">Get your heart shot</a></div>
 </div></section>
 
 <section><div class="w">
@@ -229,6 +241,7 @@ footer{padding:22px 18px;font-size:12px}
     <div><h3>Making it at home</h3><p>✕ Buy and store all six</p><p>✕ Clean, soak, boil, strain</p><p>✕ Start over tomorrow</p></div>
     <div><h3>Hridaya Shakti</h3><p>✓ All six herbs, and more</p><p>✓ Zero prep, zero mess</p><p>✓ Daily heart support</p></div>
   </div>
+  <div class="sec-cta"><a class="btn red" href="#order">Get your heart shot</a></div>
 </div></section>
 
 <section><div class="w how">
@@ -244,6 +257,7 @@ footer{padding:22px 18px;font-size:12px}
   <div><h2>How to take it</h2>
     <!-- REPLACE: confirm dosage and timing with the official pack label -->
     <ol><li>Check the pack label or ask your doctor for the right dose and timing.</li><li>Tear open one 20 ml sachet.</li><li>Take it as directed, and keep up your diet, walk and regular check-ups.</li></ol>
+    <div class="sec-cta left"><a class="btn red" href="#order">Get your heart shot</a></div>
   </div>
 </div></section>
 
@@ -254,6 +268,7 @@ footer{padding:22px 18px;font-size:12px}
     <div class="box"><b>Eat mindfully</b>More vegetables and fibre, less salt, sugar and fried food.</div>
     <div class="box"><b>Check regularly</b>Keep an eye on blood pressure, sugar and cholesterol.</div>
   </div>
+  <div class="sec-cta"><a class="btn" href="#order">Get your heart shot</a></div>
 </div></section>
 
 <!-- Care pathway: from madhavbaug.org -->
@@ -264,7 +279,7 @@ footer{padding:22px 18px;font-size:12px}
     <div class="box"><b>Treat through integrated care</b>Ayurveda programmes and Panchakarma with modern diagnostics.</div>
     <div class="box"><b>Track and sustain</b>Diet plans, guided exercise and regular doctor follow-up.</div>
   </div>
-  <p style="margin-top:18px"><a class="btn red" href="https://madhavbaug.org/contact-us#contact-form" target="_blank" rel="noopener">Book an appointment</a></p>
+  <div class="sec-cta"><a class="btn red" href="#order">Get your heart shot</a></div>
 </div></section>
 
 <section style="padding-top:0"><div class="w alert">
@@ -277,17 +292,17 @@ footer{padding:22px 18px;font-size:12px}
   <details name="faq"><summary>Who should ask a doctor first?</summary><p>Anyone with a heart condition, diabetes or blood pressure problems, anyone on blood thinners or other medicines, anyone with surgery planned, and pregnant or breastfeeding women.</p></details>
   <details name="faq"><summary>How many shots are in one jar?</summary><p>30 sachets of 20 ml each (600 ml in total).</p></details>
   <details name="faq"><summary>I have chest pain. Will this help?</summary><p>This is not for emergencies. Call 112 or go to the nearest hospital immediately.</p></details>
-  <div class="faq-help">Still have a question?<br><a class="btn red" href="tel:+917688830111">Talk to our team</a></div> <!-- REPLACE: phone -->
+  <div class="faq-help">Still have a question?<br><a class="btn red" href="#order">Get your heart shot</a></div>
 </div></section>
 
 <section class="order" id="order"><div class="w two">
-  <div><h2>Start your daily heart routine</h2><p>Share your details and send your request on WhatsApp.</p></div>
+  <div><h2>Start your daily heart routine</h2><p>Share your details and our team will get in touch with you.</p></div>
   <form id="lead">
     <input name="n" placeholder="Your name" aria-label="Your name" required>
     <input name="p" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number" aria-label="Mobile number" required>
     <input name="c" placeholder="City" aria-label="City" required>
-    <button class="btn">Send on WhatsApp</button>
-    <a class="btn line" href="https://madhavbaug.org/products?category=heart-disease" target="_blank" rel="noopener">Shop heart care products</a> <!-- REPLACE: direct product URL -->
+    <button class="btn" type="submit" id="submit-btn">Submit</button>
+    <p id="form-msg" class="form-msg" role="status" aria-live="polite"></p>
   </form>
 </div></section>
 
@@ -297,12 +312,12 @@ footer{padding:22px 18px;font-size:12px}
 </div></footer>
 
 <div class="sticky" id="sticky">
-  <a class="btn line" href="tel:+917688830111">Call now</a> <!-- REPLACE: phone -->
-  <a class="btn red" href="#order">Order Hridaya Shakti</a>
+  <a class="btn red" href="#order">Get your heart shot</a>
 </div>
 
 <script>
-var WHATSAPP = "917688830111"; // REPLACE: WhatsApp number (check that this number is on WhatsApp)
+// PASTE YOUR DEPLOYED GOOGLE APPS SCRIPT WEB APP URL BELOW:
+var SHEET_URL = "https://script.google.com/macros/s/AKfycbwauZgKh5ZVmvzAeOU1BFt6ZkrnQlxOcel3UmgH8t7ZP54BNjS0XABTD4TdgBdktDjkMg/exec";
 
 // REPLACE: image URLs. Embedded images are at the bottom, in window.IMG
 document.addEventListener("DOMContentLoaded", function(){
@@ -351,10 +366,79 @@ document.addEventListener("DOMContentLoaded", function(){
   }
   addEventListener("scroll", bar, {passive:true}); bar();
 
+  // focus name field when any CTA redirects to the bottom order form
+  document.querySelectorAll('a[href="#order"]').forEach(function(a){
+    a.addEventListener("click", function(){
+      setTimeout(function(){
+        var inp = document.querySelector('#lead input[name="n"]');
+        if(inp) inp.focus({preventScroll:true});
+      }, 500);
+    });
+  });
+
+  // Keep mobile field strictly digits-only (max 10)
+  var phoneInput = document.querySelector('#lead input[name="p"]');
+  if(phoneInput){
+    phoneInput.addEventListener("input", function(){
+      this.value = this.value.replace(/\D/g, "").slice(0, 10);
+    });
+  }
+
   document.getElementById("lead").onsubmit = function(e){
-    e.preventDefault(); var f = e.target;
-    var msg = "Hi, I want to order Hridaya Shakti Shots.\nName: " + f.n.value + "\nMobile: " + f.p.value + "\nCity: " + f.c.value;
-    window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg), "_blank");
+    e.preventDefault();
+    var f = e.target;
+    var btn = document.getElementById("submit-btn");
+    var msgBox = document.getElementById("form-msg");
+
+    function showMsg(type, text){
+      msgBox.className = "form-msg show " + type;
+      msgBox.textContent = text;
+    }
+
+    var name = f.n.value.trim();
+    var phone = f.p.value.replace(/\D/g, "").slice(0, 10);
+    var city = f.c.value.trim();
+
+    if(!name || !city){
+      showMsg("err", "Please enter your name and city.");
+      return;
+    }
+    if(!/^[6-9][0-9]{9}$/.test(phone)){
+      showMsg("err", "Please enter a valid 10-digit mobile number.");
+      return;
+    }
+    if(!SHEET_URL){
+      showMsg("warn", "Google Sheet Web App URL is not connected yet. Paste your Apps Script URL into SHEET_URL in index.html.");
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = "Submitting...";
+    msgBox.className = "form-msg";
+
+    fetch(SHEET_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ name: name, phone: phone, city: city })
+    })
+    .then(function(r){ return r.json(); })
+    .then(function(res){
+      if(res.status === "success"){
+        showMsg("ok", "Thank you! Your details have been submitted successfully.");
+        f.reset();
+      } else if(res.status === "duplicate"){
+        showMsg("warn", "This mobile number is already submitted. Please use a different number.");
+      } else {
+        showMsg("err", res.message || "Something went wrong. Please try again.");
+      }
+    })
+    .catch(function(){
+      showMsg("err", "Could not submit right now. Please try again.");
+    })
+    .finally(function(){
+      btn.disabled = false;
+      btn.textContent = "Submit";
+    });
   };
 });
 </script>
